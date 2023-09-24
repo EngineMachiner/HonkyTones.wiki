@@ -15,7 +15,7 @@
 | Cello | ![image](https://github.com/EngineMachiner/HonkyTones/assets/15896027/fa10e78c-8a2b-4ff0-a6f8-4b800c12c881) |
 | Koto | ![image](https://github.com/EngineMachiner/HonkyTones/assets/15896027/aad81c01-8156-4c11-a728-17b788a25c4a) |
 | Trombone | ![image](https://github.com/EngineMachiner/HonkyTones/assets/15896027/df31f848-9ed5-4236-92d9-14f93153a2b3) |
-| Flute | ![image](https://github.com/EngineMachiner/HonkyTones/assets/15896027/17999bc9-3ecc-4d24-a77f-48fc7e90157e) |
+| Recorder | ![image](https://github.com/EngineMachiner/HonkyTones/assets/15896027/17999bc9-3ecc-4d24-a77f-48fc7e90157e) |
 | Oboe | ![image](https://github.com/EngineMachiner/HonkyTones/assets/15896027/051a29e4-347e-461f-8876-7bef55beb357) |
 | Accordion | ![image](https://github.com/EngineMachiner/HonkyTones/assets/15896027/bb6e9ffb-3663-44a9-9d66-02e82e713143) |
 | Muted Trumpet | ![image](https://github.com/EngineMachiner/HonkyTones/assets/15896027/79c3f609-dbc0-4064-a763-f969b82bbfc4) |
