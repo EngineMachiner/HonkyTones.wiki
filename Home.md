@@ -5,7 +5,7 @@ Welcome to the HonkyTones wiki! In this page there will be specific information 
 * The config can be set to defaults by using the **restore_defaults** command in-game.
 * **"max_length"**: Maximum seconds of a youtube-dl request.
 * youtube-dl and ffmpeg binaries can be loaded. Users can use $PATH or use a relative path to the game folder.
-* **"sync_all"**: Sync with all the world music players. Can be expensive if there's a lot of music players on.
+* **"listen_all"**: Sync with all the world music players. Can be expensive if there's a lot of music players on.
 
 # Instruments
 
