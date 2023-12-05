@@ -33,6 +33,7 @@ Here is a sequence to test: G#3-C#4-G#3-G#3-A3-F#3-B3-F#3-F#3-G#3-E3-E3-E3-E3-A3
 
 # Music Player
 
+* **Do not destroy the block while it's playing! It will explode.**
 * It can play direct audio sources, media supported by youtube-dl and MIDI using the instruments slots.
 * It reads the floppy disk contents.
 * It can control the rate of the MIDI track.
