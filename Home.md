@@ -44,6 +44,10 @@ Here is a sequence to test: G#3-C#4-G#3-G#3-A3-F#3-B3-F#3-F#3-G#3-E3-E3-E3-E3-A3
 * Dragging the floppy out will stop playing.
 * MIDI can be paused. Audio Sources don't.
 
+* A **Radio** can be tuned to a music player by using them on the block. Using while sneaking will untune it.
+* A **Remote** can do different actions using the music player screen accessible from anywhere. Just calibrate it using the item on the block.
+
+
 # Digital Console
 
 * It can play notes by using the keybindings.
